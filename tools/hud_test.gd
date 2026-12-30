@@ -1,5 +1,5 @@
 extends Node
-## 临时回归测试：指证期间 HUD 按钮必须能点（用真实鼠标事件点，不是直接调函数）
+## 回归测试：指证期间 HUD 按钮必须能点（用真实鼠标事件点，不是直接调函数）
 ## 运行：Godot --path <工程> res://tools/hud_test.tscn
 
 var main: Node
