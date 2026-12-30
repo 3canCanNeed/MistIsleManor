@@ -1,0 +1,352 @@
+// ===== 坏结局 =====
+
+// ---------- 冤枉沈知微 ----------
+
+@label zhiwei
+@chapter 结局　替罪的侄女
+@bg living_night 0.8
+@bgm storm
+@amb wind
+
+me: 「凶手是你。沈知微。」
+@show zhiwei cold center 0.4
+zhiwei: 「……理由。」
+me: 「你有动机。馆捐出去，你什么都没有了。」
+me: 「你有钥匙的旧例，也有进过画室的习惯。」
+me: 「现场还有你的耳环。」
+zhiwei[angry]: 「我说过，耳环是白天掉的。」
+me: 「白天掉的耳环，不会浮在新换的地毯上。」
+zhiwei: 「……」
+@expr zhiwei cold
+zhiwei: 「陆先生，你知道你今晚最可笑的是什么吗？」
+zhiwei: 「你把每一个人的动机都数了一遍，唯独没数那个说自己『十点十分才进客厅』的人。」
+me: 「许医生有不在场证明。」
+zhiwei[sad]: 「他的不在场证明，是他自己给的死亡时间。」
+zhiwei[cold]: 「而你信了。」
+@hide zhiwei 0.3
+
+十六日上午，警察上岛。
+
+沈知微作为头号嫌疑人被带走。她没有辩解，只在上船前回头看了我一眼。
+
+@bg pier 1.0
+@ambstop
+@show linxia worry center 0.4
+linxia: 「陆老师……」
+me: 「证据是够的。动机、机会、现场。」
+linxia[worry]: 「可是那截线呢？门是怎么锁上的？」
+me: 「……」
+linxia[sad]: 「您没有回答我。」
+@hide linxia 0.3
+
+@show xu calm right 0.4
+xu: 「陆先生，辛苦你了。」
+me: 「许医生。」
+xu[calm]: 「沈小姐还年轻，糊涂了几年，总会想通的。」
+xu: 「您要是需要，我可以帮您写一份今晚的说明。」
+me: 「……麻烦您了。」
+@hide xu 0.3
+
+渡轮开走的时候，我回头看了一眼雾屿馆。
+
+三楼的窗开着，有人把窗帘拉上了。
+
+@ending bad_zhiwei 替罪的侄女
+
+// ---------- 冤枉周景行 ----------
+
+@label zhou
+@chapter 结局　画商的替身
+@bg living_night 0.8
+@bgm storm
+@amb wind
+
+me: 「凶手是你。周景行。」
+@show zhou nervous center 0.4
+zhou: 「……我？」
+me: 「十二幅假画，明天就要被公布。」
+me: 「你今晚九点在走廊打电话，说『那批画必须处理掉』。」
+me: 「你不是在转移画，你是在等人。」
+zhou[angry]: 「我没有！」
+me: 「你有动机，有机会，还有走廊上的那通电话。」
+zhou[nervous]: 「我九点半就回房了！」
+me: 「谁能证明？」
+zhou: 「……」
+@expr zhou sad
+zhou: 「陆老师，我做了二十年生意，我要是想害沈老，我不会挑今天。」
+zhou: 「我更不会在电话里把话说完。」
+@hide zhou 0.3
+
+十六日上午，警察上岛。
+
+周景行被带走。他的仓库被查，十二幅假画全部起获，报纸上写的是「知名画商制假售假，涉嫌杀人」。
+
+@bg pier 1.0
+@ambstop
+@show linxia worry center 0.4
+linxia: 「陆老师，那截线……」
+me: 「线是尼龙的。岛上到处是尼龙线。」
+linxia[sad]: 「……」
+@hide linxia 0.3
+@show xu calm right 0.4
+xu: 「陆先生，节哀。」
+me: 「许医生，您说……我是不是漏了什么？」
+xu[calm]: 「您已经尽力了。」
+xu: 「沈老这个人，从来不把自己的难处说出口。他要是有什么遗愿，也只能带走了。」
+@hide xu 0.3
+
+那天我在渡轮上，把整晚的笔记从头到尾看了三遍。
+
+每一处都指向周景行。
+
+每一处都刚好。
+
+@ending bad_zhou 画商的替身
+
+// ---------- 冤枉秦伯 ----------
+
+@label qin
+@chapter 结局　沉默的管家
+@bg living_night 0.8
+@bgm storm
+@amb wind
+
+me: 「凶手是你。秦伯。」
+@show qin normal center 0.4
+qin: 「……我？」
+me: 「你有画室的钥匙。你在这栋房子里待了三十年，闭着眼都知道哪个插销松、哪扇窗卡。」
+me: 「八点半你送先生到楼梯口，之后你有整整一个半小时。」
+qin[worry]: 「陆先生，我……」
+me: 「而且你今晚十一点才去送牛奶。为什么会拖到十一点？」
+@show zhou nervous left 0.3
+@show zhiwei cold right 0.3
+zhou: 「对啊。秦伯，您平时不是九点就送吗？」
+qin[sad]: 「……是我。」
+@hideall 0.3
+@show qin sad center 0.4
+me: 「你承认了？」
+qin: 「八点半以后我不在厨房。」
+qin[sad]: 「我儿子欠了周老板的债。我求了先生三次，先生不肯借。」
+qin: 「今晚我在书房外站了很久。我想跟他说，又不敢。」
+qin: 「十点十分我回厨房的时候，看见许医生从走廊那头过来。」
+me: 「……那你为什么承认？」
+qin[sad]: 「因为先生死了。这栋房子里总要有一个人认这个账。」
+qin: 「我六十三了。我儿子还年轻。」
+@hide qin 0.3
+
+十六日上午，警察上岛。
+
+秦伯被带走。他走的时候，把雾屿馆所有的钥匙串成一串，放在门口的地垫上。
+
+@bg pier 1.0
+@ambstop
+@show linxia sad center 0.4
+linxia: 「……秦伯不会杀人的。」
+me: 「他自己承认的。」
+linxia[sad]: 「他承认的不是杀人。他承认的是『他没在厨房』。」
+@hide linxia 0.3
+
+我在渡轮上想了一路。
+
+一个在厨房待了三十年的老人，今晚为什么不在厨房。
+
+我没有问。
+
+@ending bad_qin 沉默的管家
+
+// ---------- 冤枉唐一帆 ----------
+
+@label tang
+@chapter 结局　被撕掉的画
+@bg living_night 0.8
+@bgm storm
+@amb wind
+
+me: 「凶手是你。唐一帆。」
+@show tang angry center 0.4
+tang: 「……」
+me: 「假画是你画的。沈老明天就要公布。」
+me: 「你九点五十站在画室门口，一直等到十点。」
+me: 「你听见里面有人进去，然后听见重物倒地。」
+me: 「那不是别人倒地。那是你动手的声音。」
+tang[angry]: 「我没有！」
+me: 「你是最后一个站在门口的人。」
+tang[bitter]: 「……我要是进去了，他就不会死。」
+tang[sad]: 「我站在门口，是因为我不敢进。我怕他又说『你的手比我的稳，可惜心太急』。」
+tang: 「我怕他看我的眼神。」
+@hide tang 0.3
+
+十六日上午，警察上岛。
+
+唐一帆被带走。假画、动机、最后出现在现场——三样都齐了。
+
+@bg pier 1.0
+@ambstop
+@show linxia worry center 0.4
+linxia: 「陆老师，画架上那幅画……」
+me: 「被撕了。」
+linxia[sad]: 「谁撕的？」
+me: 「不知道。今早发现的。」
+linxia[sad]: 「……」
+@hide linxia 0.3
+@show xu calm right 0.4
+xu: 「年轻人火气大，毁一幅画不算什么。」
+xu[calm]: 「总比毁掉一个人强。」
+@hide xu 0.3
+
+我在渡轮上把笔记翻到最后一页。
+
+唐一帆说「我要是进去了，他就不会死」。
+
+我以为那是认罪。
+
+现在我才听懂，那是悔恨。
+
+@ending bad_tang 被撕掉的画
+
+// ---------- 无人相信 ----------
+
+@label trust
+@chapter 结局　无人相信
+@bg living_night 0.8
+@bgm sad
+@amb wind
+
+「够了。」
+
+@show zhou angry center 0.4
+zhou: 「陆老师，您从两点问到现在，问了四个人，四次都说错。」
+@show zhiwei cold left 0.3
+zhiwei: 「我建议你停手。」
+@show qin worry right 0.3
+qin: 「陆先生……大家都很累了。」
+@hideall 0.3
+
+我张嘴想说什么。
+
+@show linxia worry center 0.4
+linxia: 「陆老师，要不……先休息吧？」
+linxia[sad]: 「等警察来了再说。」
+@hide linxia 0.3
+
+我看着桌上摊开的文件夹。
+
+每一张纸上都写着我以为的真相，可它们互相矛盾。
+
+我说得越多，他们越不信。
+
+@show xu calm center 0.4
+xu: 「陆先生，我给你一句忠告。」
+xu[calm]: 「推理这种事，是要讲证据的。没有证据，说得越多，越像疯话。」
+xu: 「今晚的事，我会如实跟警察说。」
+@hide xu 0.3
+
+三点半，众人各自回房。
+
+我一个人坐在客厅里，把蜡烛吹灭了。
+
+@bg corridor_night 1.0
+@ambstop
+
+天亮的时候，画室的炭火盆已经被人挪回了原位。
+
+@ending bad_trust 无人相信
+
+// ---------- 海雾 ----------
+
+@label death
+@chapter 结局　海雾
+@bg studio 0.6
+@bgm storm
+@amb wind
+
+画室的门在我身后合上。
+
+@show xu calm center 0.4
+xu: 「陆先生，这么晚了，还在查？」
+me: 「……许医生。」
+xu: 「插销上的划痕，地板上的线，你都看见了。」
+xu[calm]: 「我本来以为，一个修画的不会去看门。」
+me: 「沈老说过，修复师的眼睛比谁都毒。」
+xu: 「是。他这人，说话总是这么准。」
+@expr xu serious
+xu: 「陆先生，你知道医生最怕什么吗？」
+me: 「什么？」
+xu[panic]: 「不是治不好。是明明知道治不好，还要每天去看。」
+@hide xu 0.3
+
+他往前走了一步。
+
+我退到窗边。窗外的崖有三十米高，底下是海。
+
+me: 「许医生，你冷静一点。」
+@show xu panic center 0.3
+xu: 「我很冷静。我三十年来头一次这么冷静。」
+@shake
+@flash
+@hide xu 0.2
+
+窗框是木头的，受了潮，很容易开。
+
+@bg sea_storm 1.0
+@ambstop
+@bgm sad
+
+风声很大。
+
+我最后听见的，是海。
+
+@ending bad_death 海雾
+
+// ---------- 不了了之 ----------
+
+@label silent
+@chapter 结局　不了了之
+@bg living_night 0.8
+@bgm sad
+@amb wind
+
+me: 「……等警察来了再说。」
+@show linxia worry center 0.4
+linxia: 「陆老师？」
+me: 「我手里没有一样能定罪的东西。」
+me: 「现在说，只会打草惊蛇。」
+linxia[sad]: 「……好。」
+@hide linxia 0.3
+
+三点半，众人各自回房。
+
+我回到房间，把门反锁，把笔记从头到尾誊了一遍。
+
+誊到一半，我睡着了。
+
+@bg corridor 1.0
+@bgm calm
+@ambstop
+
+十六日上午，警察上岛。
+
+画室里的一切都很整齐。炭火盆在画架另一侧，红酒杯已经洗干净放回了柜子，插销上没有划痕。
+
+法医给出的结论是：服药后头晕，撞倒架子，意外死亡。
+
+@show xu calm center 0.4
+xu: 「陆先生，您辛苦了。」
+me: 「许医生。」
+xu[calm]: 「沈老是个好人。走得太急了。」
+xu: 「您要是没别的事，我下午就搭渡轮回去了。医院那边还有病人。」
+me: 「……路上小心。」
+@hide xu 0.3
+
+@show linxia normal center 0.4
+linxia: 「陆老师，船要开了。」
+me: 「林夏。」
+linxia: 「嗯？」
+me: 「……没什么。」
+@hide linxia 0.3
+
+渡轮离岸的时候，雾屿馆一点点缩回雾里。
+
+我始终没有把那句话说出来。
+
+@ending bad_silent 不了了之

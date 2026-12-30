@@ -1,0 +1,244 @@
+// ===== 第三章 真相 =====
+
+@label start
+@chapter 第三章　真相
+@bg living_night 0.8
+@bgm deduce
+@amb rain
+
+两点五十分。
+
+烛火烧到第三根。窗外的风小了一些，雨开始落下来。
+
+@show linxia normal center 0.4
+linxia: 「陆老师，您要现在说吗？」
+me: 「怎么？」
+linxia[think]: 「现在大家都在听。要是等警察来，就只有我们自己知道了。」
+@hide linxia 0.3
+
+@choice
+> 「现在就把一切说清楚」 -> speak
+> 「等警察来了再说」 -> silent
+
+@label silent
+@jump end_bad#silent
+
+@label speak
+@hideall 0.3
+@show zhiwei cold left 0.3
+@show zhou nervous right 0.3
+zhiwei: 「陆先生，我提醒你一句。这里没有警察，你说的每一句话都只是话。」
+me: 「我知道。」
+me: 「所以我说的每一句，都会有东西作证。」
+@hideall 0.3
+
+// ---------- 密室 ----------
+
+@label lock_ask
+@present 画室是从里面反锁的。凶手是怎么做到的？
+> thread -> lock_ok {solve+=1}
+> * -> lock_ng {miss+=1}
+
+@label lock_ng
+我说了另一个可能。
+@show zhou normal center 0.4
+zhou: 「陆老师，窗户是锁死的，通风口只有拳头大。您说的这个办法，人进不去。」
+@show zhiwei cold right 0.3
+zhiwei: 「而且插销在门内侧。人不在屋里，怎么扣？」
+@hideall 0.3
+me: 「……让我再想一遍。」
+@jump lock_ask
+
+@label lock_ok
+me: 「密室是假的。门确实是从里面扣上的，但扣门的人不在里面。」
+@cg cg_door 0.5
+@hideui
+me: 「画室的门是往里开的，插销在内侧，拉环朝上。」
+me: 「凶手把一根尼龙线套在拉环上，从门缝底下穿到门外。」
+me: 「然后他关上门，在外面拉线。插销被线带着推上去，扣死。」
+me: 「线在铜拉环上磨出了新划痕，在地板上磨出了一道刮痕。」
+me: 「最后他把线抽走。抽的时候断了一截，留在插销旁边。」
+@hidecg
+@cg cg_thread 0.5
+me: 「三厘米，断口很整齐。」
+me: 「这不是钓鱼线。是医用尼龙缝合线。」
+@hidecg
+@showui
+@show linxia surprised center 0.4
+linxia: 「缝合线……」
+@hide linxia 0.3
+
+// ---------- 死亡时间 ----------
+
+@label time_ask
+@choice 真正的死亡时间，是几点？
+> 二十一点半 -> time_ng {miss+=1}
+> 二十二点整 -> time_ok {solve+=1}
+> 二十二点四十 -> time_ng {miss+=1}
+> 二十三点 -> time_ng {miss+=1}
+
+@label time_ng
+@show xu calm center 0.4
+xu: 「陆先生，这个时间是你算出来的，还是你猜出来的？」
+xu: 「尸温、尸僵、现场的痕迹，你一样都没推翻。」
+@show zhou nervous right 0.3
+zhou: 「就是就是。陆老师，您可别乱说。」
+@hideall 0.3
+me: 「……不对。再来。」
+@jump time_ask
+
+@label time_ok
+me: 「二十二点整。」
+me: 「九点五十，沈知微离开画室的时候，沈老还活着。」
+me: 「十点整，唐一帆在门外听见有人进了画室，随后听见重物倒地。」
+me: 「许医生说他十点十分才进客厅。那十分钟，他在画室里。」
+@show xu serious center 0.4
+xu: 「……」
+@hide xu 0.3
+
+// ---------- 凶手 ----------
+
+@label killer_ask
+me: 「现在说最后一件事。」
+me: 「今天晚上十点整，进了画室的人是谁。」
+@choice 凶手是谁？
+> 沈知微 -> bad_zhiwei
+> 周景行 -> bad_zhou
+> 秦伯 -> bad_qin
+> 唐一帆 -> bad_tang
+> 许清源 -> xu_caught {route=xu}
+
+@label bad_zhiwei
+@jump end_bad#zhiwei
+
+@label bad_zhou
+@jump end_bad#zhou
+
+@label bad_qin
+@jump end_bad#qin
+
+@label bad_tang
+@jump end_bad#tang
+
+@label xu_caught
+@bgm storm
+@show xu serious center 0.4
+me: 「许医生。是你。」
+@show linxia worry left 0.3
+@show zhiwei cold right 0.3
+xu[serious]: 「……理由。」
+me: 「九点五十五分你到画室门口。门是虚掩的——因为沈老给你留了门。」
+me: 「他约了你十点。你进去，他给你倒了酒，然后你们谈崩了。」
+me: 「你趁他转身，用架子上的青铜胸像砸了他的后脑。」
+xu[panic]: 「……」
+me: 「他倒地的时候是十点整。唐一帆听见了。」
+me: 「然后你把炭火盆拖到遗体旁边，把红酒杯打翻，把现场做成服药后头晕的意外。」
+me: 「最后你用缝合线扣上插销，从外面锁死这间屋子。」
+me: 「十点十分，你回到客厅，坐到十一点半。」
+@expr xu serious
+xu: 「陆先生，你讲得很好听。」
+xu: 「可是你少了一样东西。」
+xu[calm]: 「动机。」
+xu: 「我为什么要杀他？」
+
+@label motive_ask
+@present 他说没有动机。你要出示什么？
+> medical_file -> motive_ok {solve+=1}
+> * -> motive_ng {miss+=1}
+
+@label motive_ng
+我说了另一个理由。
+xu[calm]: 「这算不上动机。」
+xu: 「沈老对我有恩，我在这栋房子里进出了十年。你要凭这个定我的罪？」
+@jump motive_ask
+
+@label motive_ok
+me: 「五年前的医疗事故。」
+me: 「患者死亡，主治医生许清源。家属撤诉，案子不了了之。」
+me: 「沈老手里有复印件，还有当时的用药记录。」
+@show xu panic center 0.4
+xu: 「……他连那个都留着。」
+me: 「他约你十点谈的就是这件事。」
+me: 「他给你最后一次自首的机会。你没有要。」
+xu[panic]: 「他说要公开！他说要让我身败名裂！」
+xu: 「我行医三十年！我救过的人比他画过的画还多！」
+me: 「所以你杀了他。」
+@hideall 0.3
+
+// ---------- 物证 ----------
+
+@label bag_ask
+@bgm deduce
+许清源没有再说话。
+客厅里静得能听见蜡烛芯在响。
+
+@show linxia normal center 0.4
+linxia: 「陆老师，还差一样对不对？」
+me: 「线。我需要那卷线。」
+@hide linxia 0.3
+@show xu calm center 0.4
+xu: 「医疗箱是我的私人物品。」
+xu: 「陆先生，你不是警察，你没有权力搜。」
+@hide xu 0.3
+
+@choice
+> 「请把医疗箱打开」 -> bag_try
+> 「……算了，等警察来搜」 -> bag_skip
+
+@label bag_skip
+me: 「……算了。等警察来了再搜。」
+@show linxia worry center 0.4
+linxia: 「陆老师……」
+me: 「没有物证，我说的话就只是话。」
+@hide linxia 0.3
+@jump to_normal
+
+@label bag_try
+me: 「请把医疗箱打开。」
+@show xu calm center 0.4
+xu: 「我拒绝。」
+@hide xu 0.3
+@if linxia_trust >= 2
+@show linxia normal center 0.4
+linxia: 「许医生，我是馆里的生活助理。馆里的东西，我有权检查。」
+linxia[think]: 「再说，您要是不打开，我们就只能等警察来。」
+linxia: 「到时候就不是我一个人要看了。」
+@hide linxia 0.3
+@show qin stern center 0.4
+qin: 「许医生。先生已经死了。这栋房子现在我说了算。」
+qin: 「请把箱子打开。」
+@hide qin 0.3
+@show xu panic center 0.4
+xu: 「……」
+@hide xu 0.3
+@bg studio 0.8
+医疗箱就放在画室的角落。
+我把它搬到灯下，打开。
+@se door
+纱布、酒精、止血钳、镇静剂。
+最底下，压在一叠处方单下面，是一卷尼龙缝合线。
+线头有断口。
+@clue suture_kit
+me: 「就是这个。」
+me: 「粗细、材质、断口，和插销旁边那截完全对得上。」
+@show linxia surprised center 0.4
+linxia: 「……真的在这儿。」
+@hide linxia 0.3
+@jump to_true
+@else
+@show linxia worry center 0.4
+linxia: 「许医生……」
+@hide linxia 0.3
+@show zhou nervous center 0.4
+zhou: 「陆老师，要不……咱们等警察吧。」
+@hide zhou 0.3
+许清源把医疗箱抱在怀里，一句话都不说。
+没有物证。我说的每一句话，都只是话。
+@jump to_normal
+@endif
+
+@label to_normal
+@jump end_true#normal
+
+@label to_true
+@jump end_true#start

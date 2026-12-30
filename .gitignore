@@ -1,0 +1,12 @@
+# Godot 4 的导入缓存，首次打开工程会自动重新生成
+.godot/
+
+# 导出的可执行文件（约 156 MB，超过 GitHub 单文件 100 MB 上限；需要分发时用 Release）
+build/
+
+# 系统与编辑器杂项
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak

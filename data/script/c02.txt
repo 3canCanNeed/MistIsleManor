@@ -1,0 +1,265 @@
+// ===== 第二章 六个谎言 =====
+
+@label start
+@chapter 第二章　六个谎言
+@bg living_night 0.8
+@bgm investigate
+@amb wind
+
+两点整。客厅。蜡烛换过一轮。
+
+我把文件夹摊在桌上，把所有人叫到一起。
+
+@show linxia normal center 0.4
+linxia: 「陆老师，我该做什么？」
+me: 「坐我旁边，把每个人说的时间记下来。」
+@choice
+> 「你的记性比我的好，拜托了」 -> lx_note {linxia_trust+1}
+> 「不用，我自己记」 -> lx_no
+
+@label lx_note
+linxia[smile]: 「交给我。我给沈老师记过三年的账，一分一厘都不会错。」
+@jump ask_zhiwei
+
+@label lx_no
+linxia[normal]: 「好。那我给您倒茶。」
+@jump ask_zhiwei
+
+// ---------- 沈知微 ----------
+
+@label ask_zhiwei
+@hideall 0.3
+@show zhiwei normal center 0.4
+me: 「沈小姐，二十一点到二十二点之间，你在哪里？」
+zhiwei: 「在房间。」
+me: 「有人能证明吗？」
+zhiwei[cold]: 「没有。我一个人。」
+me: 「画室的地毯上有一只珍珠耳环。」
+zhiwei: 「我今晚没进过画室。」
+
+@label zw_ask
+@present 她坚称今晚没进过画室。你要出示什么？
+> earring -> zw_ok {solve+=1}
+> * -> zw_ng {miss+=1}
+
+@label zw_ng
+我把手里的东西推到她面前。
+zhiwei[cold]: 「这说明不了什么。」
+zhiwei: 「我在这栋房子里住了二十年。一只耳环、一张纸、一段传闻，都定不了我的罪。」
+zhiwei[normal]: 「你要是没有别的东西，我就回房了。」
+@jump zw_ask
+
+@label zw_ok
+我把那只珍珠耳环放在桌上。
+me: 「沈小姐，这是你的。掉在画架旁边的地毯上。」
+zhiwei[angry]: 「……」
+me: 「画室的地毯是今天下午刚换的。白天掉的耳环，会压在绒毛底下，不会浮在上面。」
+zhiwei: 「……我九点半进过画室。」
+@clue zhiwei_testimony
+zhiwei[sad]: 「我想找遗嘱。他把馆捐了，我不反对，可我至少想知道他打算怎么安排我。」
+me: 「那时候他活着？」
+zhiwei[normal]: 「活着。他在画画，还骂了我两句。」
+me: 「你几点离开的？」
+zhiwei: 「九点五十。我出门的时候，听见他拿起画室那部座机。」
+me: 「他说了什么？」
+zhiwei[cold]: 「『你上来吧，我在等你。』」
+me: 「……他约的人，是十点。」
+zhiwei: 「我以为是周景行。」
+@hide zhiwei 0.3
+@show linxia think left 0.3
+linxia: 「九点五十还活着。那就只剩十点之后了。」
+me: 「记下来。」
+@hide linxia 0.3
+
+// ---------- 周景行 ----------
+
+@label ask_zhou
+@show zhou normal center 0.4
+me: 「周老板，二十一点到二十二点之间，你在哪里？」
+zhou: 「在房间。九点半以后我就回房了，再没出来过。」
+
+@label zh_ask
+@present 他说九点半以后再没出来过。你要出示什么？
+> call_log -> zh_ok {solve+=1}
+> * -> zh_ng {miss+=1}
+
+@label zh_ng
+我把手里的东西推到桌上。
+zhou[smile]: 「陆老师，您这是没话找话。」
+zhou: 「我一个做生意的，犯得着跟沈老过不去？再说了，我连画室的门朝哪边开都快忘了。」
+@jump zh_ask
+
+@label zh_ok
+me: 「九点整，你在走廊打电话。」
+zhou[nervous]: 「……我打个电话怎么了？」
+me: 「你说『那批画今晚必须处理掉』。」
+me: 「哪批画？」
+zhou[angry]: 「……你听谁说的？」
+me: 「十二幅『沈墨卿早期作品』。明天上午，鉴定报告就会公布那是假的。」
+me: 「你现在跟我说实话，还来得及。」
+zhou[nervous]: 「……那批画不是我做的。」
+zhou[sad]: 「我只是个卖画的。画从哪儿来，我问过，他不说，我就卖。」
+me: 「谁画的？」
+zhou: 「……唐一帆。」
+me: 「唐一帆？」
+zhou[nervous]: 「那小子临摹沈老的笔法，能乱真。三年前他缺钱，找上我，我……我就让他仿了一批。」
+zhou: 「沈老上个月看出来了。他没找我，只是把鉴定报告写完了。」
+me: 「所以你今晚要『处理掉』。」
+zhou: 「我想把仓库里那几幅转移走。可我九点半就回房了，之后再没出来。」
+zhou[normal]: 「陆老师，我要是想杀人，我会等报告出来以后再动手。杀了他，报告反而会提前公布。」
+me: 「……这话倒是真的。」
+@hide zhou 0.3
+
+// ---------- 秦伯 ----------
+
+@label ask_qin
+@show qin normal center 0.4
+me: 「秦伯，画室的钥匙只有您有？」
+qin: 「我有。先生一把，我一把。」
+me: 「还有谁有？」
+qin[worry]: 「……沈小姐小时候有一把。后来先生收回来了。」
+me: 「今晚您最后一次看到先生是什么时候？」
+qin[sad]: 「八点半散席。先生回画室，我送到楼梯口。」
+me: 「之后呢？」
+qin[normal]: 「我回厨房收拾。十点十分，我端茶去客厅，看见许医生从走廊那头过来。」
+@clue qin_testimony
+me: 「走廊那头？」
+qin: 「是。那头只有画室和先生的书房。」
+qin[worry]: 「我当时想，许医生大概是去书房拿药。先生这半年常把药放在书房。」
+me: 「他进客厅以后呢？」
+qin: 「他就坐下了。一直坐到十一点半。」
+@hide qin 0.3
+@show linxia think left 0.3
+linxia: 「十点十分从走廊回客厅……那不正好是许医生说的时间吗？」
+me: 「是他说的时间。也是他唯一能证明自己的时间。」
+@hide linxia 0.3
+
+// ---------- 唐一帆 ----------
+
+@label ask_tang
+@show tang normal center 0.4
+me: 「唐一帆，二十一点到二十二点之间，你在哪里？」
+tang: 「在房间画画。」
+me: 「有人能证明吗？」
+tang[bitter]: 「我一个人住一间房，从来没人来证明我什么。」
+me: 「那批假画是你画的。」
+tang[angry]: 「……」
+me: 「十二幅。签名、笔触、颜料年代都对不上，只有一样对得上——笔触像你。」
+me: 「我在画室看到那幅没画完的画，背景那片海，和你三年前的《潮》是一个画法。」
+tang[sad]: 「……是周景行让你说的？」
+me: 「他说是你找上他的。」
+tang[angry]: 「他放屁！」
+tang[sad]: 「……是我画的。我妈住院那年，我需要钱。周景行说，仿沈老的早期作品，没人会查。」
+tang: 「我以为只仿一两幅。我不知道他敢卖十二幅。」
+me: 「沈老知道是你吗？」
+tang[bitter]: 「上个月他把我叫去，盯着我看了很久，说了一句『你的手比我的稳，可惜心太急』。」
+tang[sad]: 「他没有拆穿我。他只是不让我再画了。」
+me: 「所以你今晚去找他。」
+tang[surprised]: 「……你怎么知道？」
+me: 「你九点五十到过画室门口。」
+tang[normal]: 「……我听见他在打电话，说『你上来吧，我在等你』。」
+tang: 「我不敢进，就站在走廊等。」
+tang[angry]: 「十点整，有人来了。」
+me: 「谁？」
+tang: 「没看清。走廊没开灯，我只看见一个影子进了画室，门关上了。」
+tang[sad]: 「然后我就听见里面『咚』的一声。很闷。」
+@clue tang_testimony
+me: 「十点整？」
+tang: 「十点整。我看了眼手表。」
+tang[bitter]: 「我以为是沈老摔了东西。我……我不敢进去。我要是进去了，也许他就不会死。」
+me: 「后来为什么不说？」
+tang[sad]: 「说了有什么用？画是我仿的，凶器是我老师的胸像，我又是最后一个站在门口的人。」
+tang: 「换了你，你敢说吗？」
+@hide tang 0.3
+@show linxia worry left 0.3
+linxia: 「……他也是被自己困住的。」
+@choice
+> 「能说出来，就不算太晚」 -> tang_soft {linxia_trust+1}
+> 「不管有什么理由，沉默就是帮凶」 -> tang_hard
+
+@label tang_soft
+me: 「能说出来，就不算太晚。」
+@expr linxia normal
+linxia: 「……嗯。」
+@hide linxia 0.3
+@jump ask_xu
+
+@label tang_hard
+me: 「不管有什么理由，沉默就是帮凶。」
+tang[bitter]: 「……我知道。」
+@hide linxia 0.3
+@jump ask_xu
+
+// ---------- 许清源 ----------
+
+@label ask_xu
+@bgm deduce
+@show xu calm center 0.4
+me: 「许医生，轮到你了。」
+xu[calm]: 「请讲。」
+me: 「二十一点到二十二点之间，你在哪里？」
+xu: 「九点四十五分，我在房间整理医疗箱。九点五十五分，我去了画室。」
+me: 「你去了画室？」
+xu[calm]: 「沈老约我十点谈事情。我到门口的时候，门虚掩着，我敲了两下，没有人应。」
+xu: 「我以为他睡着了，就回客厅了。十点十分，我进了客厅，从那以后一直坐到十一点半。」
+me: 「你说你没进画室。」
+xu[serious]: 「我没有进去。门是虚掩的，屋里没有声音。我是个医生，最清楚这时候不该打扰。」
+xu[calm]: 「陆先生，我知道你在怀疑我。但我有不在场证明。」
+xu: 「十点十分以后，我一直在客厅，沈小姐、林夏、秦伯都能作证。」
+xu: 「而我检查遗体的时候，遗体还有余温，尸僵已经出现。死亡时间在二十二点四十到二十三点之间。」
+xu[serious]: 「那个时间，我在客厅。」
+
+@label xu_ask1
+@present 他说遗体还有余温。你要出示什么？
+> brazier -> xu_ok1 {solve+=1}
+> * -> xu_ng1 {miss+=1}
+
+@label xu_ng1
+我把手里的东西放到桌上。
+xu[calm]: 「这和遗体的温度没有关系。」
+xu: 「陆先生，我行医三十年，尸温是最基本的东西。你要是没有别的依据，我建议你不要乱说。」
+@jump xu_ask1
+
+@label xu_ok1
+me: 「炭火盆。」
+me: 「它本来在画架另一侧，被人拖到遗体旁边不到半米。地板上有拖痕，炭灰比平时多一倍。」
+me: 「有人在遗体旁边烤了很久的火。」
+xu[serious]: 「……那也只能说明遗体凉得慢。」
+me: 「凉得慢，就说明你的尸温判断不可信。」
+xu[calm]: 「就算尸温不可信，尸僵也不会骗人。」
+xu: 「尸僵已经出现，说明死亡时间不会早于二十二点三十。」
+xu: 「那个时间，我已经在客厅了。」
+
+@label xu_ask2
+@present 他说死亡时间不会早于二十二点三十。你要出示什么？
+> tang_testimony -> xu_ok2 {solve+=1}
+> * -> xu_ng2 {miss+=1}
+
+@label xu_ng2
+我说了一个不相干的推测。
+xu[calm]: 「这只是你的猜想。」
+xu: 「陆先生，我理解你的心情。但你不能因为沈老对我有意见，就把罪名扣在我头上。」
+@jump xu_ask2
+
+@label xu_ok2
+me: 「十点整，有人在画室门外听见里面『咚』的一声。」
+me: 「很闷，像重物倒地。」
+xu[serious]: 「……谁？」
+me: 「唐一帆。他九点五十就站在走廊里等，一直等到十点。」
+me: 「他看见一个影子进了画室，然后听见那一声。」
+xu[panic]: 「……」
+me: 「许医生，你的死亡时间，从二十二点四十，被推到了二十二点整。」
+me: 「十点十分你才进客厅。那十分钟，足够你把插销扣上。」
+xu[panic]: 「陆先生，你这是有罪推定。」
+me: 「我只是在还原时间线。」
+@hide xu 0.3
+@show linxia worry center 0.4
+linxia: 「陆老师……」
+me: 「我没事。」
+@hide linxia 0.3
+
+@if miss >= 4
+@jump end_bad#trust
+@endif
+
+@jump c03#start

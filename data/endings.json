@@ -1,0 +1,12 @@
+[
+	{ "id": "true_end", "title": "雾散之后", "type": "真结局" },
+	{ "id": "hidden_end", "title": "最后一幅画", "type": "隐藏结局" },
+	{ "id": "normal_end", "title": "未闭合的环", "type": "普通结局" },
+	{ "id": "bad_zhiwei", "title": "替罪的侄女", "type": "坏结局" },
+	{ "id": "bad_zhou", "title": "画商的替身", "type": "坏结局" },
+	{ "id": "bad_qin", "title": "沉默的管家", "type": "坏结局" },
+	{ "id": "bad_tang", "title": "被撕掉的画", "type": "坏结局" },
+	{ "id": "bad_trust", "title": "无人相信", "type": "坏结局" },
+	{ "id": "bad_death", "title": "海雾", "type": "坏结局" },
+	{ "id": "bad_silent", "title": "不了了之", "type": "坏结局" }
+]

@@ -1,0 +1,253 @@
+// ===== 终章 结局 =====
+
+@label start
+@chapter 终章　雾散
+@bg studio 0.8
+@bgm sad
+@amb wind
+
+三点四十分。
+
+许清源坐在画室的椅子上，医疗箱放在脚边。他一直没有再说话。
+
+@show xu calm center 0.4
+xu: 「……他给我倒了酒。」
+me: 「什么？」
+xu[sad]: 「我进去的时候，他在调色。他没抬头，说『坐，桌上有酒』。」
+xu: 「我把事情说了。我说我不自首，我说我还有三年就退休了。」
+xu[calm]: 「他放下笔，看了我很久。」
+xu: 「他说——『清源，你现在去自首，我陪你去。路上有人问，我给你作证』。」
+xu[sad]: 「我笑了一下。我说沈老，您这双手不能沾这种事。」
+xu: 「然后我看见他转过去了。他去拿酒杯。」
+xu[panic]: 「……我没想杀他。我只是不想让他再说话。」
+@hide xu 0.3
+
+@show linxia worry left 0.3
+@show zhiwei cold right 0.3
+linxia: 「……」
+zhiwei: 「伯父到最后，都在替别人找台阶。」
+zhiwei[sad]: 「他这辈子只对一件事狠——他自己的画。」
+@hideall 0.3
+
+我把那截尼龙线和整卷缝合线一起装进证物袋，封口，写上时间。
+
+@bg corridor 1.0
+@ambstop
+@bgm calm
+
+十六日上午十点。
+
+台风过去了。海面平得像一块被擦过的玻璃。
+
+警笛声从海上传过来的时候，雾屿馆的门口已经站满了人。
+
+@bg pier 1.0
+
+许清源被两名警察押上渡轮。他经过我身边的时候，停了一下。
+
+@show xu calm center 0.4
+xu: 「陆先生。」
+me: 「许医生。」
+xu: 「那幅画……他画的是谁？」
+me: 「不知道。脸还没画完。」
+xu[sad]: 「我在这栋房子里进出了十年，从来没见他画过人。」
+xu: 「你要是知道了，替我看看。」
+@hide xu 0.3
+
+@show zhou normal left 0.3
+zhou: 「陆老师，鉴定报告的事……我会去说明。」
+me: 「十二幅。」
+zhou[nervous]: 「十二幅。仓库里还有三幅没卖出去的，我全交。」
+@hide zhou 0.3
+@show tang bitter right 0.3
+tang: 「我也去。」
+me: 「你去干什么？」
+tang[normal]: 「画是我仿的。我不去说清楚，这辈子都画不干净。」
+@hide tang 0.3
+@show zhiwei normal center 0.4
+zhiwei: 「馆的事，我按他的意思办。」
+me: 「不卖了？」
+zhiwei[cold]: 「不卖了。」
+zhiwei[normal]: 「我原来以为他要把沈家的东西送出去。现在我才明白，他是怕这些东西留在沈家，会烂。」
+@hide zhiwei 0.3
+
+@show linxia normal center 0.4
+linxia: 「陆老师，您要走了吗？」
+me: 「修复做完了，该走了。」
+linxia[worry]: 「……哦。」
+linxia[normal]: 「那幅没画完的画，还留在画架上。基金会的人说，要等交接完再处理。」
+linxia: 「您要不要……再看一眼？」
+@hide linxia 0.3
+
+@choice
+> 「那幅画，我想再看一眼」 -> look_painting
+> 「不了，该走了」 -> leave
+
+@label leave
+me: 「不了。该走了。」
+@show linxia normal center 0.4
+linxia: 「……那我送您上船。」
+@hide linxia 0.3
+@jump true_finish
+
+@label look_painting
+@bg studio 0.8
+@bgm sad
+画室里的东西都被登记过了，只有那幅画还立在画架上。
+
+一个少女的半张脸。眼睛下面还差一笔。
+
+我凑近去看。背景那片海的颜色很新，是今晚才调出来的；可是在那片海的下面，透出一点很淡的旧色。
+
+@show linxia normal center 0.4
+linxia: 「陆老师，您在看什么？」
+me: 「他改过。这幅画底下还有一层。」
+@if linxia_trust >= 3
+@jump hidden
+@else
+linxia[think]: 「底下还有一层？那是什么？」
+me: 「不知道。得等基金会的人来了，用红外线看。」
+@hide linxia 0.3
+@jump true_finish
+@endif
+
+@label true_finish
+@bg pier 1.0
+@bgm tender
+渡轮在十一点整解缆。
+
+雾屿馆在身后一点点变小，最后缩成一块灰白色的石头，落在海面上。
+
+@show linxia smile center 0.4
+linxia: 「陆老师！」
+me: 「嗯？」
+linxia[smile]: 「基金会缺一个懂画的人。您要是没活干，来看看？」
+me: 「我考虑一下。」
+linxia[smile]: 「考虑多久？」
+me: 「……到岸再说。」
+@hide linxia 0.3
+
+@cg cg_dawn 0.8
+@hideui
+雾散了。
+海面上第一次能看见对岸的灯。
+@showui
+@ending true_end 雾散之后
+
+// ---------- 隐藏结局 ----------
+
+@label hidden
+@cg cg_truth 0.8
+@hideui
+我用放大镜看画布的右下角。
+颜料底下压着一行很小的字，是用铅笔写的，几乎被盖掉了。
+「一九九八年，雾屿。她站在码头上，说她要走了。」
+@showui
+@hidecg 0.6
+@bg studio 0.6
+@show linxia worry center 0.4
+linxia: 「一九九八年……」
+me: 「林夏，你母亲叫什么名字？」
+linxia[sad]: 「……林婉。」
+me: 「沈老在日记里写过这个名字。二十七年前，他有一个学生，叫林婉。」
+me: 「她后来离开了雾屿岛，再也没有回来。」
+linxia[sad]: 「我妈……从来没跟我提过这里。」
+me: 「他这两年没画过人像。他说画人像会想起不该想的事。」
+me: 「今晚他画了。」
+@expr linxia sad
+linxia: 「……他画的是我妈。」
+@hide linxia 0.3
+
+画框的背面有一道缝。我用刀尖挑开。
+
+里面折着一封信。
+
+「小夏：
+
+你母亲走的时候，我没能送她。她把你留在岛上，我也没敢认。
+
+这三年让你记账、让你管杂务，不是让你打杂。基金会下个月成立，我原本想让你管账。
+
+馆里的东西我捐出去，是因为留给你，你就要替它们活一辈子。我不想你过我这种日子。
+
+画没画完，是我的错。你要是想把它画完，颜料在柜子第二层。
+
+——沈墨卿」
+
+@show linxia sad center 0.4
+linxia: 「……陆老师。」
+me: 「嗯。」
+linxia[sad]: 「我今天才知道，他一直在教我。」
+me: 「他教了你三年。你都学会了。」
+@expr linxia normal
+linxia: 「……那这幅画，我能不能自己画完？」
+me: 「能。」
+@expr linxia smile
+linxia: 「您留下来教我吧。就两周。」
+me: 「……我考虑一下。」
+linxia[smile]: 「考虑多久？」
+me: 「……到岸再说。」
+@hide linxia 0.3
+@cg cg_dawn 0.8
+@hideui
+雾散了。
+画架上那幅画，后来多了一笔。
+@showui
+@ending hidden_end 最后一幅画
+
+// ---------- 普通结局 ----------
+
+@label normal
+@chapter 终章　未闭合的环
+@bg living_night 0.8
+@bgm sad
+@amb wind
+
+三点四十分。
+
+许清源把医疗箱抱在怀里，从头到尾没有再说一句话。
+
+@show xu calm center 0.4
+xu: 「陆先生，你讲得很好。」
+xu: 「可是你没有一样东西能证明那卷线是我的。」
+xu[calm]: 「岛上有渔具，有钓线。你凭什么说是缝合线？」
+me: 「……」
+xu: 「沈老是我的病人，我关心他的身体，这不算犯罪。」
+@hide xu 0.3
+
+@show linxia worry center 0.4
+linxia: 「陆老师，那截线……」
+me: 「我只能说它和缝合线的材质一样。一样，不等于就是。」
+linxia[sad]: 「……」
+@hide linxia 0.3
+
+十六日上午，警察上岛。
+
+许清源作为「最后接触死者的人」被带走问话。医疗箱被封存，检验结果要等两周。
+
+@bg pier 1.0
+@ambstop
+
+@show zhou nervous left 0.3
+@show zhiwei cold right 0.3
+zhou: 「陆老师，您说……这算不算破案？」
+me: 「不算。」
+zhiwei: 「那凶手呢？」
+me: 「……他会等到检验结果出来。」
+zhiwei[cold]: 「两周。」
+me: 「两周里，他可以把这栋房子里的东西再收拾一遍。」
+@hideall 0.3
+
+渡轮解缆的时候，雾还没散。
+
+@show linxia worry center 0.4
+linxia: 「陆老师，您觉得……能查出来吗？」
+me: 「能。」
+linxia: 「您不是说，没有物证吗？」
+me: 「线会说话。只要有人肯听。」
+linxia[normal]: 「……那我留下来听。」
+me: 「你不用——」
+linxia[smile]: 「我本来就在这儿住了三年。再住两周，不算久。」
+@hide linxia 0.3
+
+@ending normal_end 未闭合的环

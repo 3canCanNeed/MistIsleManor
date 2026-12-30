@@ -1,0 +1,307 @@
+// ===== 序章 抵达 =====
+
+@chapter 序章　雾屿
+
+@bgm calm
+@amb wind
+@bg sea_storm 1.0
+
+渡轮在浪里颠了四十分钟。
+
+我扶着栏杆，看远处的岛从雾里一点点浮出来。说是岛，其实更像一块被人随手丢在海里的石头，只够盖一栋房子。
+
+房子就是雾屿馆。
+
+主人沈墨卿，油画大师，脾气和名气一样大。三个月前他托人找到我，说馆里那批藏画受了潮，要我做两周的修复和编目。报酬给得很高，高到我没法拒绝。
+
+唯一的问题是，我上岛这天，台风「白鲸」正好擦着海岸过来。
+
+@bg pier 0.8
+
+「陆老师！这边这边！」
+
+码头上有人在挥手。二十出头的姑娘，米白色的针织开衫，怀里抱着一本厚得离谱的登记册。
+
+@show linxia smile center 0.4
+linxia: 「您就是陆寻陆老师吧？我是林夏，馆里的生活助理。沈老师让我来接您。」
+me: 「叫我陆寻就行。我是来修画的，不是来当老师的。」
+linxia[smile]: 「那可不行，我们这儿管谁都叫老师。沈老师原话——『进了雾屿馆，连扫地的都得叫老师』。」
+me: 「……他听起来不太好相处。」
+linxia: 「他只是不太会说话。」
+@expr linxia worry
+linxia: 「您要是听见他说『你画的这是什么』，别往心里去。他对谁都这样，包括他自己。」
+me: 「谢谢提醒。」
+@expr linxia normal
+linxia: 「行李给我吧。路上小心，栈桥滑。」
+
+@hide linxia 0.3
+@bg manor_ext 1.0
+
+从码头到馆里只有一条石板路，两边是海。风把雾吹开一角，能看见雾屿馆——三层，灰白色，屋顶压得很低，窗户却开得极大。
+
+像一只闭着嘴的兽。
+
+@bg hall 0.8
+
+门在我敲门之前就开了。
+
+@show qin normal center 0.4
+qin: 「陆先生。我是这里的管家，姓秦。」
+me: 「秦伯。」
+qin[worry]: 「不敢当。先生叫我老秦就好。」
+qin[normal]: 「您的房间在二楼东侧。行李已经送上去了。」
+me: 「其他客人呢？」
+qin: 「都到了。先生今晚在餐厅设宴，八点开席。」
+
+@hide qin 0.3
+@bg living 0.8
+
+客厅很大，大到有点空。墙上挂满了画，从天花板一直排到踢脚线。
+
+@show zhiwei normal left 0.4
+@show zhou smile right 0.4
+
+沙发上的女人先抬起头。三十出头，深灰色西装，头发一丝不乱。
+
+zhiwei: 「新来的修复师？」
+me: 「陆寻。」
+zhiwei[cold]: 「沈知微。沈墨卿是我伯父。」
+zhou: 「哎呀，这位就是陆老师！久仰久仰。」
+@move zhou center 0.4
+
+男人四十多岁，笑容很热络，递过来一张名片。名片烫金，边角磨得有点毛。
+
+zhou[smile]: 「周景行，景行艺术经纪。二十年老交情了，沈老的画都是我经手卖出去的。」
+me: 「二十年。」
+zhou: 「可不是嘛。沈老这人嘴硬心软，跟他打交道得有耐心。」
+zhiwei[cold]: 「周老板的耐心，主要用在账期上。」
+@expr zhou nervous
+zhou: 「……沈小姐真会开玩笑。」
+@expr zhiwei normal
+zhiwei: 「陆先生，伯父今晚大概会提一些让你意外的事。到时候不必表态，听着就好。」
+me: 「什么事？」
+zhiwei: 「你听了就知道。」
+
+@hideall 0.3
+@bg corridor 0.8
+
+上二楼的楼梯拐角站着一位老人，五十多岁，白大褂洗得发白，手里拎着一只旧医疗箱。
+
+@show xu calm center 0.4
+xu: 「陆先生。我是许清源，沈老的私人医生。」
+me: 「许医生。」
+xu[calm]: 「沈老这两年身体一直不太好，我每周都上岛。这几天岛上风大，您要是有什么不舒服，随时找我。」
+me: 「麻烦您了。」
+xu: 「不麻烦。医生的本分。」
+
+@hide xu 0.3
+
+走廊尽头有个年轻人，背对着我们，盯着墙上一幅画。他穿着一件沾满颜料的衬衫，袖口卷到肘上。
+
+@show tang normal center 0.4
+me: 「这幅画是——」
+tang: 「仿的。」
+me: 「什么？」
+tang[bitter]: 「我说这幅是仿的。笔触是对的，签名是错的，连画布的年代都对不上。」
+me: 「你看得出来？」
+tang[normal]: 「我在这栋房子里住了六年。六年，每天看这些画，闭着眼都能摸出哪一笔是谁的。」
+tang: 「唐一帆。沈墨卿的学生。」
+me: 「学生。」
+tang[bitter]: 「曾经是。」
+
+@hide tang 0.3
+@bg dining 0.8
+@bgm calm
+
+八点整，餐厅。
+
+长桌上摆着七副碗筷。灯是暖的，窗外的风把玻璃吹得嗡嗡响。
+
+@show shen normal center 0.5
+
+老人从侧门走进来。七十不到，背很直，头发全白，眼神像一把没开刃的刀。
+
+shen: 「都坐。」
+shen: 「今天叫你们来，有两件事。」
+shen[stern]: 「第一件。雾屿馆，连同馆里全部藏品，下个月起捐给国家，成立墨卿美术馆。」
+
+@show zhiwei angry farleft 0.3
+@show zhou nervous left 0.3
+@show xu calm right 0.3
+@show qin worry farright 0.3
+
+刀叉碰到盘子的声音很清脆。
+
+zhiwei: 「伯父。」
+shen: 「你有意见？」
+zhiwei[angry]: 「这是沈家两代人的东西。您一句话就送出去？」
+shen[stern]: 「沈家两代人，我父亲那一代饿死在船上，我这一代把它们买回来。你要是能说出哪一幅是你掏钱买的，我改主意。」
+zhiwei: 「……」
+@expr zhiwei cold
+zhiwei: 「我明白了。」
+
+@hide zhiwei 0.3
+@expr zhou normal
+zhou: 「沈老，捐馆是好事，可您别累着。鉴定报告那事，咱们慢慢来——」
+shen: 「第二件。」
+shen[stern]: 「明天上午，我会公布一份鉴定报告。市面上流通的十二幅『沈墨卿早期作品』，全是假的。」
+
+@expr zhou nervous
+zhou: 「……沈老，这话可不能乱说。」
+shen: 「我画了五十年画，签名用了几种笔，我比谁都清楚。」
+shen: 「谁做的，谁自己心里有数。我不点名，是给最后一次机会。」
+@expr xu serious
+@expr qin worry
+
+餐厅里静了三秒。窗外的风把灯罩吹得晃了一下。
+
+@hideall 0.3
+@show shen normal center 0.4
+shen: 「陆寻。」
+me: 「在。」
+shen: 「你是修复师，眼睛比他们都毒。」
+shen[stern]: 「今晚十点半，到二楼画室来。有一幅画，我要你当场看。」
+me: 「好。」
+shen: 「别迟到。我讨厌等。」
+@hide shen 0.3
+
+晚宴在八点半散场。
+
+@bg corridor_night 0.8
+@bgm storm
+@amb wind
+
+九点，我在房间整理工具。放大镜、手术刀、矿物颜料、棉签，一样样摆开。
+
+门被敲了两下。
+
+@show linxia normal center 0.4
+linxia: 「陆老师，没打扰您吧？」
+me: 「没有。」
+linxia[think]: 「我刚才去厨房热牛奶，路过走廊，听见周老板在打电话。」
+linxia: 「他背对着我，没发现我。他说——『那批画今晚必须处理掉』。」
+me: 「处理掉？」
+linxia[worry]: 「我也不知道是什么意思。可他说话的语气不太对。」
+linxia[normal]: 「我记性不好，这种事还是您帮我记着吧。」
+@clue call_log
+me: 「记下了。」
+linxia[smile]: 「那我先回去啦。十点半您要去画室是吧？沈老师那个人，迟到一分钟能念叨半年。」
+@hide linxia 0.3
+
+十点二十，我拿着放大镜下楼。
+
+@bg living_night 0.8
+
+楼梯走到一半，灯灭了。
+
+不是慢慢暗下去，是「啪」的一声，整栋房子同时黑掉。台风把电线杆吹倒了。
+
+me: 「……偏偏这时候。」
+
+我在楼梯上站了十秒，等眼睛适应。风从窗缝里挤进来，带着海腥味。
+
+@amb wind
+
+客厅里亮起一点烛光。
+
+@show xu calm center 0.4
+xu: 「大家都在吧？别乱走，楼梯滑。」
+@show linxia worry left 0.3
+linxia: 「我在。陆老师呢？」
+me: 「我也在。刚才在楼梯上，差点摔下来。」
+@show qin worry right 0.3
+qin: 「我这就去看看配电箱。」
+xu: 「别去。外面风太大，摔下去没人知道。」
+@show zhiwei normal farleft 0.3
+zhiwei: 「伯父还在画室。他画画的时候不喜欢被人打扰，敲门也没用。」
+@show zhou nervous farright 0.3
+zhou: 「沈老那脾气……我去敲门，八成要被骂出来。」
+qin: 「……先生今晚还没喝牛奶。」
+@expr qin normal
+qin: 「我去热一杯送上去。」
+
+@hideall 0.3
+@wait 1.0
+
+十一点零五分。
+
+@show qin worry center 0.4
+qin: 「不对。」
+linxia: 「怎么了？」
+@show linxia worry left 0.3
+qin[worry]: 「画室的门从里面扣着。我敲了很久，没有人应。」
+me: 「沈老画画的时候会不会戴着耳塞？」
+qin: 「先生从不戴耳塞。他说画画要听。」
+qin[stern]: 「我拿钥匙试过了。钥匙能进锁孔，但插销是从里面扣死的，钥匙转不动。」
+
+@hideall 0.3
+@bgm deduce
+@bg corridor_night 0.6
+
+撞门用了三个人。周景行和唐一帆轮流撞，第四下的时候，插销崩开。
+
+@se door
+@flash
+@shake
+
+@cg cg_crime 0.6
+@hideui
+
+画室很大，炭火盆的余温还在。
+
+沈墨卿倒在画架前，脸朝下。后脑有一处凹陷，血已经半干。
+
+一尊青铜胸像倒在他身边，底座朝上。
+
+@showui
+@hidecg 0.5
+@bg studio 0.6
+@show linxia worry left 0.4
+@show qin sad right 0.4
+qin: 「……先生。」
+linxia: 「沈老师……沈老师！」
+@expr linxia worry
+linxia: 「陆老师，您别过去——」
+me: 「没事。我见过很多画，也见过很多死掉的东西。」
+
+我蹲下去，两根手指搭在他颈侧。
+
+没有脉搏。皮肤还带着一点温度。
+
+@expr qin sad
+qin: 「都怪我。要是我早点上来——」
+me: 「秦伯，现在不是自责的时候。」
+@hideall 0.3
+@show zhou nervous center 0.4
+zhou: 「报、报警吧。」
+me: 「电话线断了，手机在这岛上只有一格信号，刚才试过了，打不出去。」
+@show xu serious right 0.3
+xu: 「台风要到十六号才过。渡轮最早十六号上午能靠岸。」
+@show zhiwei cold left 0.3
+zhiwei: 「也就是说，我们要和凶手在这栋房子里一起待两天。」
+@show tang angry farleft 0.3
+tang: 「凭什么说是凶手？说不定是他自己摔的！」
+xu[serious]: 「我检查过了。后脑的伤口是一次重击造成的，角度和力度都不像摔倒。」
+xu[calm]: 「遗体还有余温，尸僵已经出现。我判断，死亡时间在二十二点四十分到二十三点之间。」
+@expr tang surprised
+tang: 「……二十二点四十？」
+@hideall 0.3
+
+我站起身，看了一眼那尊青铜胸像。
+
+它是从画架对面的架子上掉下来的。架子有一米二高。
+
+一个七十岁的老人，头晕摔倒，撞翻架子，胸像砸在后脑上——这个说法很顺。
+
+顺得让我不太舒服。
+
+@show linxia worry center 0.4
+linxia: 「陆老师，您在想什么？」
+me: 「我在想，这栋房子里现在有六个人，其中一个刚刚杀了人。」
+me: 「而警察要两天以后才到。」
+@expr linxia normal
+linxia: 「……那我们怎么办？」
+me: 「先把现场看一遍。所有人一起，谁都别落单。」
+@hide linxia 0.3
+
+@jump c01#start
